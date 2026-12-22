@@ -1,0 +1,4 @@
+{
+  "heal_small":  {"name": "Bình Hồi Máu Nhỏ",  "type": "heal",   "amount": 40,  "price": 100, "currency": "coin", "desc": "Hồi 40 máu. Phím H khi đang chơi."},
+  "heal_large":  {"name": "Bình Hồi Máu Lớn",  "type": "heal",   "amount": 100, "price": 250, "currency": "coin", "desc": "Hồi 100 máu."}
+}

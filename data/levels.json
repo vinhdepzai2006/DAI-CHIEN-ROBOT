@@ -1,0 +1,36 @@
+[
+  {"id": 1, "name": "Thành Phố Tương Lai", "desc": "Chặn đợt tấn công đầu tiên.", "reward_coins": 200, "reward_gems": 0,
+   "waves": [
+     {"enemies": [{"type": "scout", "count": 3}]},
+     {"enemies": [{"type": "scout", "count": 4}, {"type": "gunner", "count": 1}]},
+     {"enemies": [{"type": "scout", "count": 3}, {"type": "gunner", "count": 2}]},
+     {"enemies": [{"type": "boss_guardian", "count": 1}]}
+   ]},
+  {"id": 2, "name": "Sa Mạc Cát Đỏ", "desc": "Kẻ địch mạnh hơn xuất hiện.", "reward_coins": 300, "reward_gems": 0,
+   "waves": [
+     {"enemies": [{"type": "scout", "count": 4}, {"type": "gunner", "count": 2}]},
+     {"enemies": [{"type": "brute", "count": 1}, {"type": "scout", "count": 3}]},
+     {"enemies": [{"type": "gunner", "count": 3}, {"type": "brute", "count": 1}]},
+     {"enemies": [{"type": "boss_titan", "count": 1}]}
+   ]},
+  {"id": 3, "name": "Căn Cứ Ngầm", "desc": "Đối đầu trùm đầu tiên.", "reward_coins": 450, "reward_gems": 5,
+   "waves": [
+     {"enemies": [{"type": "scout", "count": 5}, {"type": "gunner", "count": 2}]},
+     {"enemies": [{"type": "brute", "count": 2}]},
+     {"enemies": [{"type": "boss_guardian", "count": 1}, {"type": "scout", "count": 3}]}
+   ]},
+  {"id": 4, "name": "Quỹ Đạo Không Gian", "desc": "Chiến đấu ngoài vũ trụ.", "reward_coins": 600, "reward_gems": 8,
+   "waves": [
+     {"enemies": [{"type": "gunner", "count": 4}, {"type": "scout", "count": 4}]},
+     {"enemies": [{"type": "brute", "count": 2}, {"type": "gunner", "count": 2}]},
+     {"enemies": [{"type": "brute", "count": 3}, {"type": "gunner", "count": 3}]},
+    {"enemies": [{"type": "boss_titan", "count": 1}, {"type": "scout", "count": 4}]}
+   ]},
+  {"id": 5, "name": "Hạm Đội Mẹ", "desc": "Trận chiến cuối cùng bảo vệ Trái Đất.", "reward_coins": 1000, "reward_gems": 20,
+   "waves": [
+     {"enemies": [{"type": "scout", "count": 6}, {"type": "gunner", "count": 3}]},
+     {"enemies": [{"type": "brute", "count": 3}, {"type": "gunner", "count": 3}]},
+     {"enemies": [{"type": "boss_guardian", "count": 1}, {"type": "brute", "count": 2}]},
+     {"enemies": [{"type": "boss_titan", "count": 1}, {"type": "scout", "count": 4}]}
+   ]}
+]

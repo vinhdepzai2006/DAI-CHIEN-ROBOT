@@ -1,0 +1,7 @@
+{
+  "ax07":  {"name": "Robot Hộ Vệ AX-07", "role": "Cân bằng",   "hp": 120, "speed": 300, "color": [210, 215, 230], "skills": ["shield"],            "price": 0,    "currency": "coin", "desc": "Robot phòng thủ đa năng. Nội tại: giảm 10% sát thương nhận."},
+  "blaze": {"name": "Blaze - Pháo Lửa",  "role": "Sát thương", "hp": 100, "speed": 280, "color": [235, 110, 60],  "skills": ["laser_beam", "overdrive"],   "price": 1500, "currency": "coin", "desc": "Hỏa lực mạnh. Nội tại: +15% sát thương gây ra."},
+  "volt":  {"name": "Volt - Tia Chớp",   "role": "Tốc độ",     "hp": 90,  "speed": 360, "color": [240, 220, 80],  "skills": ["overdrive"],         "price": 2000, "currency": "coin", "desc": "Cực nhanh. Nội tại: giảm 15% thời gian giữa hai đòn đánh thường."},
+  "titan": {"name": "Titan - Thiết Giáp","role": "Trụ cột",    "hp": 180, "speed": 220, "color": [90, 130, 200],  "skills": ["shield", "heal_pulse"],      "price": 40,   "currency": "gem",  "desc": "Giáp dày. Nội tại: giảm 25% sát thương nhận."},
+  "shade": {"name": "Shade - Bóng Đêm",  "role": "Sát thủ",    "hp": 85,  "speed": 340, "color": [150, 90, 210],  "skills": ["laser_beam"],        "price": 60,   "currency": "gem",  "desc": "Mong manh nhưng chí mạng. Nội tại: +25% sát thương."}
+}

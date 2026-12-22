@@ -1,0 +1,8 @@
+{
+  "fist_basic":   {"name": "Đấm Cơ Bản",       "type": "fist",  "damage": 15, "range": 76, "cooldown": 0.35, "price": 0,   "currency": "coin", "color": [220, 220, 235], "desc": "Đòn đánh tay không cơ bản của AX-07."},
+  "sword_basic":  {"name": "Kiếm Năng Lượng", "type": "sword", "damage": 25, "range": 120, "cooldown": 0.35, "price": 0,   "currency": "coin", "color": [0, 220, 255], "desc": "Kiếm cơ bản, nhanh và đáng tin cậy."},
+  "sword_plasma": {"name": "Kiếm Plasma",     "type": "sword", "damage": 45, "range": 140, "cooldown": 0.45, "price": 600, "currency": "coin", "color": [255, 90, 200], "desc": "Lưỡi plasma xuyên giáp, tầm chém rộng."},
+  "gun_basic":    {"name": "Súng Xung",       "type": "gun",   "damage": 12, "projectile_speed": 900,  "cooldown": 0.25, "price": 0,   "currency": "coin", "color": [0, 220, 255], "desc": "Súng bắn đạn xung, bắn xa."},
+  "gun_laser":    {"name": "Súng Laser",      "type": "gun",   "damage": 22, "projectile_speed": 1200, "cooldown": 0.30, "price": 900, "currency": "coin", "color": [255, 70, 70],  "desc": "Đạn laser nhanh, sát thương cao."},
+  "gun_rail":     {"name": "Pháo Điện Từ",    "type": "gun",   "damage": 60, "projectile_speed": 1500, "cooldown": 0.80, "price": 30,  "currency": "gem",  "color": [255, 230, 80], "desc": "Mỗi phát một cú nổ lớn."}
+}

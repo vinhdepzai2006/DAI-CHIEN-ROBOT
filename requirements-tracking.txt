@@ -1,0 +1,6 @@
+# Chỉ cần khi dùng điều khiển bằng camera (Pose Tracking).
+# Dùng Python 3.9 - 3.12.
+# QUAN TRỌNG: mediapipe từ 0.10.30 trở lên đã bỏ API mà game dùng -> phải đúng 0.10.21.
+mediapipe==0.10.21
+numpy<2
+opencv-python>=4.8,<4.12
